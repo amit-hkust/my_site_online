@@ -45,7 +45,7 @@ We arranged for trained undercover men and women to pose as potential clients an
 Although intended to protect consumers from predatory debt collection practices, stricter collection regulations may affect hospitals, which rely on collectors to recover delinquent unsecured debt. Our paired-county stacked difference-in-differences design shows that these regulations increase hospital receivables and allowances for uncollectible debt while reducing receivables-collateralized borrowing and profitability. Despite unchanged inpatient volume, hospitals reduce medical labor and care capacity, including critical-care beds and critical-care days per inpatient, and shift toward higher-charge procedures, while exhibiting rising mortality. Nonprofit hospitals reduce charity care for uninsured patients. Overall, these consumer protection laws have consequences for hospitals, healthcare quality, and consumers' access to healthcare.
 </div>
 </details>
-<div class=p2>Presentations: NFA 2026, MFA 2026, 2nd Annual Conference on the Economics and Finance of Healthcare and Medicine at WashU Olin Business School, CICF 2026, University of Washington, Arizona State University, Georgetown University, Cornell University, Boston University, University of Iowa, University of Georgia, and Georgia Institute of Technology.
+<div class=p2>Conference Presentations: NFA 2026, MFA 2026, 2nd Annual Conference on the Economics and Finance of Healthcare and Medicine at WashU Olin Business School, CICF 2026, University of Washington, Arizona State University, Georgetown University, Cornell University, Boston University, University of Iowa, University of Georgia, and Georgia Institute of Technology.
 </div>
 <br>
 
@@ -57,7 +57,7 @@ Although intended to protect consumers from predatory debt collection practices,
 Clean Air Act nonattainment imposes higher costs on entrants than incumbents, which may induce incumbents to strategically increase pollution to deter entry and strengthen market power. Consistent with this, during the 1997 PM2.5 standards' nonattainment-determination window, ex-ante near-nonattainment-threshold firms increased emissions relative to those slightly away. The increase was stronger at PM2.5-intensive and near-monitor plants, and where incumbents had greater incentives to deter entry. We identify two mechanisms: within-plant cross-media substitution toward air and cross-plant reallocation within multi-plant firms, neither of which raises aggregate emissions. Following nonattainment, plant openings decline, and local emissions correlate positively with firm profits and valuations.
 </div>
 </details>
-<div class=p2>Presentations: 2027 ASU Sonoran Winter Finance Conference
+<div class=p2>Conference Presentations: 2027 ASU Sonoran Winter Finance Conference
 </div>
 <br>
 <br>
@@ -70,7 +70,7 @@ Clean Air Act nonattainment imposes higher costs on entrants than incumbents, wh
 We exploit staggered immigration enforcement to examine undocumented-worker employment at small businesses and how lending relationships shape such employment. Stricter enforcement increases firm exits but also wages and formal employment per establishment in undocumented-worker-intensive sectors, consistent with substitution toward formal labor driving exits among marginal firms and higher employment at surviving firms. These responses are stronger in counties with a larger ex-ante share of banks undergoing M&A or M&A-induced branch closures, and among firms borrowing from distant branches or from banks with less experience in high-risk-area lending and lower compliance spending. Overall, banking relationships appear inversely associated with undocumented-worker employment.
 </div>
 </details>
-<div class=p2>Presentations: ABFER 2026, 2026 Bretton Woods Accounting and Finance Ski Conference, FMA Annual Meeting 2025 New Ideas Session, Asia-Pacific Corporate Finance Online Workshop.
+<div class=p2>Conference Presentations: ABFER 2026, 2026 Bretton Woods Accounting and Finance Ski Conference, FMA Annual Meeting 2025 New Ideas Session, Asia-Pacific Corporate Finance Online Workshop.
 </div>
 <br>
 
