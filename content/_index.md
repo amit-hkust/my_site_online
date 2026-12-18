@@ -57,6 +57,9 @@ Although intended to protect consumers from predatory debt collection practices,
 Clean Air Act nonattainment imposes higher costs on entrants than incumbents, which may induce incumbents to strategically increase pollution to deter entry and strengthen market power. Consistent with this, during the 1997 PM2.5 standards' nonattainment-determination window, ex-ante near-nonattainment-threshold firms increased emissions relative to those slightly away. The increase was stronger at PM2.5-intensive and near-monitor plants, and where incumbents had greater incentives to deter entry. We identify two mechanisms: within-plant cross-media substitution toward air and cross-plant reallocation within multi-plant firms, neither of which raises aggregate emissions. Following nonattainment, plant openings decline, and local emissions correlate positively with firm profits and valuations.
 </div>
 </details>
+<div class=p2>Presentations: 2027 ASU Sonoran Winter Finance Conference
+</div>
+<br>
 <br>
 
 
